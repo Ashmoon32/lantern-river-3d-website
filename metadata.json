@@ -1,0 +1,6 @@
+{
+  "name": "Lantern River",
+  "description": "A serene single-file 3D scroll-telling experience where a glowing procedural lotus lantern drifts down a moonlit night river using Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
