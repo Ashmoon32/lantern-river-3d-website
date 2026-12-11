@@ -10,11 +10,14 @@ View your app in AI Studio: https://ai.studio/apps/c165e275-b6e5-4dc1-8adc-c385b
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
    `npm install`
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Live Demo
+
+[Lantern Reiver 3D Website Demo](https://ashmoon32.github.io/lantern-river-3d-website/)
